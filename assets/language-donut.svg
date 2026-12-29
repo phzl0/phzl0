@@ -6,34 +6,34 @@
 <text x="28" y="35" font-size="12" letter-spacing="2" fill="#54DBFF">LANGUAGE ANALYTICS</text>
 <text x="28" y="63" font-size="22" font-weight="bold" fill="#e5eee9">Linguagens utilizadas</text>
 <circle cx="172" cy="170" r="91" fill="none" stroke="#293750" stroke-width="27"/>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#00D9FF" stroke-width="27" stroke-dasharray="215.580 356.190" stroke-dashoffset="-0.000" transform="rotate(-90 172 170)"><title>JavaScript: 37.7%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#B36BFF" stroke-width="27" stroke-dasharray="171.283 400.487" stroke-dashoffset="-215.580" transform="rotate(-90 172 170)"><title>Python: 30.0%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#00E89A" stroke-width="27" stroke-dasharray="113.690 458.079" stroke-dashoffset="-386.862" transform="rotate(-90 172 170)"><title>TypeScript: 19.9%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#FF9F43" stroke-width="27" stroke-dasharray="36.801 534.969" stroke-dashoffset="-500.553" transform="rotate(-90 172 170)"><title>HTML: 6.4%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#518BFF" stroke-width="27" stroke-dasharray="33.107 538.663" stroke-dashoffset="-537.353" transform="rotate(-90 172 170)"><title>CSS: 5.8%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#FF5F9E" stroke-width="27" stroke-dasharray="0.877 570.893" stroke-dashoffset="-570.460" transform="rotate(-90 172 170)"><title>Shell: 0.2%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#D9F04A" stroke-width="27" stroke-dasharray="0.323 571.447" stroke-dashoffset="-571.337" transform="rotate(-90 172 170)"><title>Dockerfile: 0.1%</title></circle>
-<circle cx="172" cy="170" r="91" fill="none" stroke="#FF6B57" stroke-width="27" stroke-dasharray="0.110 571.660" stroke-dashoffset="-571.660" transform="rotate(-90 172 170)"><title>Outras: 0.0%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#00D9FF" stroke-width="27" stroke-dasharray="204.362 367.408" stroke-dashoffset="-0.000" transform="rotate(-90 172 170)"><title>JavaScript: 35.7%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#B36BFF" stroke-width="27" stroke-dasharray="187.202 384.568" stroke-dashoffset="-204.362" transform="rotate(-90 172 170)"><title>Python: 32.7%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#00E89A" stroke-width="27" stroke-dasharray="107.775 463.995" stroke-dashoffset="-391.564" transform="rotate(-90 172 170)"><title>TypeScript: 18.8%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#FF9F43" stroke-width="27" stroke-dasharray="37.107 534.663" stroke-dashoffset="-499.339" transform="rotate(-90 172 170)"><title>HTML: 6.5%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#518BFF" stroke-width="27" stroke-dasharray="34.082 537.688" stroke-dashoffset="-536.446" transform="rotate(-90 172 170)"><title>CSS: 6.0%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#FF5F9E" stroke-width="27" stroke-dasharray="0.831 570.938" stroke-dashoffset="-570.528" transform="rotate(-90 172 170)"><title>Shell: 0.1%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#D9F04A" stroke-width="27" stroke-dasharray="0.306 571.464" stroke-dashoffset="-571.360" transform="rotate(-90 172 170)"><title>Dockerfile: 0.1%</title></circle>
+<circle cx="172" cy="170" r="91" fill="none" stroke="#FF6B57" stroke-width="27" stroke-dasharray="0.104 571.666" stroke-dashoffset="-571.666" transform="rotate(-90 172 170)"><title>Outras: 0.0%</title></circle>
 <text x="172" y="167" text-anchor="middle" font-size="23" font-weight="bold" fill="#e9f2ed">100%</text>
-<text x="172" y="189" text-anchor="middle" font-size="12" fill="#9bb6a8">6 repositórios</text>
+<text x="172" y="189" text-anchor="middle" font-size="12" fill="#9bb6a8">8 repositórios</text>
 <rect x="355" y="102" width="12" height="12" rx="3" fill="#00D9FF"/>
 <text x="376" y="112" font-size="12" fill="#d5e6de">JavaScript</text>
-<text x="376" y="132" font-size="15" font-weight="bold" fill="#94E7FF">37.7%</text>
+<text x="376" y="132" font-size="15" font-weight="bold" fill="#94E7FF">35.7%</text>
 <rect x="355" y="150" width="12" height="12" rx="3" fill="#B36BFF"/>
 <text x="376" y="160" font-size="12" fill="#d5e6de">Python</text>
-<text x="376" y="180" font-size="15" font-weight="bold" fill="#94E7FF">30.0%</text>
+<text x="376" y="180" font-size="15" font-weight="bold" fill="#94E7FF">32.7%</text>
 <rect x="355" y="198" width="12" height="12" rx="3" fill="#00E89A"/>
 <text x="376" y="208" font-size="12" fill="#d5e6de">TypeScript</text>
-<text x="376" y="228" font-size="15" font-weight="bold" fill="#94E7FF">19.9%</text>
+<text x="376" y="228" font-size="15" font-weight="bold" fill="#94E7FF">18.8%</text>
 <rect x="355" y="246" width="12" height="12" rx="3" fill="#FF9F43"/>
 <text x="376" y="256" font-size="12" fill="#d5e6de">HTML</text>
-<text x="376" y="276" font-size="15" font-weight="bold" fill="#94E7FF">6.4%</text>
+<text x="376" y="276" font-size="15" font-weight="bold" fill="#94E7FF">6.5%</text>
 <rect x="564" y="102" width="12" height="12" rx="3" fill="#518BFF"/>
 <text x="585" y="112" font-size="12" fill="#d5e6de">CSS</text>
-<text x="585" y="132" font-size="15" font-weight="bold" fill="#94E7FF">5.8%</text>
+<text x="585" y="132" font-size="15" font-weight="bold" fill="#94E7FF">6.0%</text>
 <rect x="564" y="150" width="12" height="12" rx="3" fill="#FF5F9E"/>
 <text x="585" y="160" font-size="12" fill="#d5e6de">Shell</text>
-<text x="585" y="180" font-size="15" font-weight="bold" fill="#94E7FF">0.2%</text>
+<text x="585" y="180" font-size="15" font-weight="bold" fill="#94E7FF">0.1%</text>
 <rect x="564" y="198" width="12" height="12" rx="3" fill="#D9F04A"/>
 <text x="585" y="208" font-size="12" fill="#d5e6de">Dockerfile</text>
 <text x="585" y="228" font-size="15" font-weight="bold" fill="#94E7FF">0.1%</text>
@@ -42,19 +42,19 @@
 <text x="585" y="276" font-size="15" font-weight="bold" fill="#94E7FF">0.0%</text>
 <path d="M28 291 H752" stroke="#2d473d"/>
 <text x="28" y="315" font-size="13" fill="#dce9e2" font-weight="bold">Frameworks e ferramentas identificados</text>
-<text x="28" y="333" font-size="10" fill="#a1afc3">% dos 6 repositórios analisados que utilizam a tecnologia; 0 não analisados</text>
+<text x="28" y="333" font-size="10" fill="#a1afc3">% dos 8 repositórios analisados que utilizam a tecnologia; 0 não analisados</text>
 <rect x="28" y="347" width="173" height="29" rx="6" fill="#192239" stroke="#485C87"/>
 <text x="38" y="366" font-size="12" fill="#d6e7df">React</text>
-<text x="192" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">50.0%</text><title>3 de 6 repositórios</title>
+<text x="192" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">37.5%</text><title>3 de 8 repositórios</title>
 <rect x="213" y="347" width="173" height="29" rx="6" fill="#192239" stroke="#485C87"/>
 <text x="223" y="366" font-size="12" fill="#d6e7df">Node.js</text>
-<text x="377" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">16.7%</text><title>1 de 6 repositórios</title>
+<text x="377" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">12.5%</text><title>1 de 8 repositórios</title>
 <rect x="398" y="347" width="173" height="29" rx="6" fill="#192239" stroke="#485C87"/>
 <text x="408" y="366" font-size="12" fill="#d6e7df">FastAPI</text>
-<text x="562" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">33.3%</text><title>2 de 6 repositórios</title>
+<text x="562" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">25.0%</text><title>2 de 8 repositórios</title>
 <rect x="583" y="347" width="173" height="29" rx="6" fill="#192239" stroke="#485C87"/>
 <text x="593" y="366" font-size="12" fill="#d6e7df">Docker</text>
-<text x="747" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">50.0%</text><title>3 de 6 repositórios</title>
+<text x="747" y="366" text-anchor="end" font-size="11" font-weight="bold" fill="#D3A8FF">37.5%</text><title>3 de 8 repositórios</title>
 <path d="M28 418 H752" stroke="#2d473d"/>
-<text x="28" y="436" font-size="11" fill="#91a99f">Por bytes detectados pelo GitHub · Atualizado em 28/12/2026 UTC</text>
+<text x="28" y="436" font-size="11" fill="#91a99f">Por bytes detectados pelo GitHub · Atualizado em 29/12/2026 UTC</text>
 </g></svg>

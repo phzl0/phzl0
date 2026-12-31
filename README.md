@@ -68,57 +68,75 @@ Estudo os fundamentos e as aplicações de **modelos de linguagem, agentes de IA
 
 ## Projetos
 
-<sub>**Nota sobre os projetos:** são protótipos e laboratórios de desenvolvimento, com foco na **funcionalidade, lógica de negócio, arquitetura, integrações e automações**. A navegação, a disposição de botões e abas, os textos e o acabamento visual podem não seguir padrões finais de UX/UI. A prioridade é demonstrar o funcionamento técnico; interfaces e experiência de uso continuam em evolução.</sub>
+<sub>**Nota:** são protótipos e laboratórios, com foco em **funcionalidade, lógica de negócio, arquitetura, integrações e automações**. As interfaces continuam em evolução.</sub>
 
+### LEVEL COMMERCE
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/phzl0/Ecommerce">LEVEL COMMERCE — Ecommerce Beta</a></h3>
-<p>E-commerce gamificado com catálogo, sacola, pedidos, passe por temporada, missões, XP e recompensas digitais. Desenvolvido com Java, Spring Boot, PostgreSQL e React.</p>
-<p><b>Foco:</b> operação de loja, segurança, integração de pagamentos e gamificação.</p>
-<p><b>Status:</b> beta para testes locais via Docker; pagamentos desativados por padrão.</p>
-<a href="https://github.com/phzl0/Ecommerce#readme">Testar a beta — passo a passo Linux e Windows</a>
-<p><sub>A beta está na branch feat/checkout-gamification. A versão publicada anteriormente pode ter funcionalidades diferentes.</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/phzl0/QuestLog">Progress Hub</a></h3>
-<p>Comunidade competitiva de desenvolvedores conectada ao GitHub, com contribuições, XP, níveis, temporadas, missões e conquistas.</p>
-<p><b>Foco:</b> integração com GitHub, comunidade e gamificação.</p>
-<p><b>Status:</b> beta; funcionalidades e regras em evolução.</p>
-<p><b>Origem:</b> evolução de um projeto open-source (QuestLog).</p>
-<a href="https://progress-hub-ten.vercel.app/">Acessar a beta</a> · <a href="https://github.com/phzl0/QuestLog#readme">Instalação e documentação</a>
-</td>
-</tr>
-</table>
+Loja virtual gamificada, com catálogo, pedidos, pós-venda, marketplace, passe por temporada, missões e recompensas.
 
-### [Command Center](https://github.com/phzl0/CommanderCenter) — Beta
+- **Como foi desenvolvido:** aplicação única em Spring Boot com as regras no servidor, banco versionado por migrações, vitrine leve e testes de tela automáticos.
+- **Tecnologias:** Java, Spring Boot, PostgreSQL, Flyway, JavaScript, Preact, Thymeleaf, Docker, JUnit e Playwright.
+- **Status:** beta em ambiente local, com pagamentos reais desativados. Código em repositório privado.
 
-Centro pessoal de informações para acompanhar o mercado e organizar a rotina, com dashboards, notícias, indicadores econômicos, agenda e análise de planilhas e documentos. Desenvolvido com **Python, FastAPI, PostgreSQL, React e TypeScript**.
+### [Progress Hub](https://github.com/phzl0/ProgressHub)
 
-**Status:** beta com execução local via Docker; funcionalidades e integrações em evolução.
+Comunidade de desenvolvedores ligada ao GitHub, em que contribuições viram XP, níveis, temporadas, missões e conquistas.
 
-[Repositório e passo a passo de instalação](https://github.com/phzl0/CommanderCenter#readme)
+- **Como foi desenvolvido:** evolução do projeto aberto QuestLog, com interface e API separadas e um processo próprio que sincroniza os dados do GitHub.
+- **Tecnologias:** JavaScript, React, Vite, Node.js, Express, MongoDB e Docker.
+- **Status:** beta. A interface está publicada, mas a API hospedada está fora do ar; use a instalação local.
 
-### [Agente IA](https://github.com/phzl0/Agente_IA) — Beta
+[Instalação e documentação](https://github.com/phzl0/ProgressHub#readme)
 
-Assistente de inteligência artificial com **chat web, conversas salvas, perfil local e consulta a documentos**, disponível também pelo terminal. Desenvolvido com **Python, FastAPI, React, TypeScript, SQLite e API Gemini**.
+### [Command Center](https://github.com/phzl0/CommanderCenter)
 
-**Foco:** integração de ferramentas com **MCP**, recuperação de informações com **RAG lexical (BM25)** e compreensão prática do fluxo de um agente de IA.
+Centro pessoal de informações, com indicadores econômicos, notícias, agenda e análise de planilhas e documentos.
 
-**Status:** beta para execução local; exige chave própria da API Gemini. Sem busca na internet nesta versão.
+- **Como foi desenvolvido:** API modular, com um módulo por assunto, dados separados por conta e fontes externas com alternativa em caso de falha.
+- **Tecnologias:** Python, FastAPI, SQLAlchemy, PostgreSQL, Pandas, React, TypeScript e Docker.
+- **Status:** beta para uso local.
 
-[Repositório e passo a passo para testar — Linux e Windows](https://github.com/phzl0/Agente_IA#readme)
+[Instalação e documentação](https://github.com/phzl0/CommanderCenter#readme)
 
-### [RPA Automation Lab](https://github.com/phzl0/RPA-Automation-Lab) — Beta
+### [Agente IA](https://github.com/phzl0/Agente_IA)
 
-Laboratório de automação de processos integrado a um **ERP demonstrativo**, com dashboard administrativo, pedidos, produtos, estoque, auditoria e chat com IA pelo navegador ou CLI. Desenvolvido com **Python, Flask, SQLite, Playwright, Gemini e Docker**.
+Assistente de conversa que consulta documentos e usa ferramentas, pelo navegador ou pelo terminal.
 
-**Foco:** integração entre **LLM e RPA**. O **modelo de linguagem interpreta a solicitação**, as ferramentas consultam e validam os registros reais, e o **RPA (Playwright) é responsável por executar cadastros, edições e exclusões na interface do ERP**, após confirmação do administrador. A IA não altera os dados diretamente.
+- **Como foi desenvolvido:** um único agente em Python atende as duas entradas; as ferramentas usam o protocolo MCP, e a busca em documentos usa o algoritmo BM25.
+- **Tecnologias:** Python, FastAPI, React, TypeScript, SQLite, MCP e API Gemini.
+- **Status:** beta para uso local; exige chave própria da API Gemini.
 
-**Status:** beta para testes locais via Docker; histórico de conversas persistente, consultas e confirmações de operações. Ambiente experimental sem autenticação de usuários; utilizar somente dados fictícios.
+[Instalação e documentação](https://github.com/phzl0/Agente_IA#readme)
 
-[Repositório e passo a passo para testar — Linux e Windows](https://github.com/phzl0/RPA-Automation-Lab#readme)
+### [RPA Automation Lab](https://github.com/phzl0/RPA-Automation-Lab)
+
+ERP demonstrativo em que um robô preenche os formulários a partir de pedidos escritos em português.
+
+- **Como foi desenvolvido:** o pedido vira um comando, o Python valida, a pessoa confirma e só então o robô opera a tela. Tudo fica na auditoria.
+- **Tecnologias:** Python, Flask, SQLite, Playwright, API Gemini e Docker.
+- **Status:** beta para uso local, com login de administrador; use somente dados fictícios.
+
+[Instalação e documentação](https://github.com/phzl0/RPA-Automation-Lab#readme)
+
+### [Leitor Fiscal](https://github.com/phzl0/Leitor-Fiscal)
+
+Lê notas fiscais e boletos, refaz as contas e mostra o que não fecha.
+
+- **Como foi desenvolvido:** leitura e conferência separadas, com regras escritas a partir dos leiautes oficiais e aprovação sempre feita por uma pessoa.
+- **Tecnologias:** Python, Flask, pypdf, SQLite e API Gemini (opcional).
+- **Status:** beta para uso local.
+
+[Instalação e documentação](https://github.com/phzl0/Leitor-Fiscal#readme)
+
+### [Avaliador](https://github.com/phzl0/Avaliador-IA)
+
+Aplica a mesma prova de 50 questões a modelos de linguagem e agentes e gera um boletim com acertos, custo e tempo.
+
+- **Como foi desenvolvido:** questões em JSON, correção por regras fixas e comparação estatística entre os resultados.
+- **Tecnologias:** Python, HTML, CSS e API Gemini.
+- **Status:** beta para uso local, pelo terminal.
+
+[Instalação e documentação](https://github.com/phzl0/Avaliador-IA#readme)
 
 ---
 
